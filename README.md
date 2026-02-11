@@ -1,6 +1,6 @@
 # SVHN Digit Recognition -- Deep Learning for Street View House Numbers
 
-A comparative study of **ANN vs CNN architectures** for real-world digit classification on the SVHN dataset. This project implements 4 progressively complex models -- from a basic neural network (69% accuracy) to an advanced CNN with regularization (91% accuracy) -- demonstrating the impact of convolutional layers, dropout, and batch normalization on image recognition tasks.
+A comparative study of **ANN vs CNN architectures** for real-world digit classification on the SVHN dataset. This project implements 4 progressively complex models from a basic neural network (69% accuracy) to an advanced CNN with regularization (91% accuracy), demonstrating the impact of convolutional layers, dropout, and batch normalization on image recognition tasks.
 
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00)
